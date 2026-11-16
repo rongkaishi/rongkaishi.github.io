@@ -1,0 +1,97 @@
+[
+  {
+    "id": "interaction",
+    "title": "XR Interaction Techniques",
+    "description": "Designing precise, comfortable ways to select, manipulate, and navigate in extended reality.",
+    "image": "/assets/img/research/xr-interaction-techniques.png",
+    "image_alt": "Schematic illustration of XR interaction techniques",
+    "themes": [
+      {
+        "id": "selection",
+        "title": "3D Selection and Manipulation",
+        "description": "Designing techniques that address challenges in selecting and manipulating 3D objects, regardless of input modality.",
+        "url": "/research/selection/"
+      },
+      {
+        "id": "gestural",
+        "title": "Gestural Interaction",
+        "description": "Designing and evaluating gesture-based techniques and gesture vocabularies across VR tasks.",
+        "url": "/research/gestural/"
+      },
+      
+
+      {
+        "id": "multimodal",
+        "title": "Multimodal Interaction",
+        "description": "Combining input or feedback modalities to enable more effective VR interactions.",
+        "url": "/research/multimodal/"
+      },
+      {
+        "id": "motor",
+        "title": "Motor Performance Modeling",
+        "description": "Developing explanatory and predictive models of pointing, steering, movement accuracy, and related motor behavior.",
+        "url": "/research/motor/"
+      }
+    ]
+  },
+  {
+    "id": "games",
+    "title": "XR Games",
+    "description": "Exploring how embodied interaction can support engaging and comfortable VR play.",
+    "image": "/assets/img/research/xr-games.png",
+    "image_alt": "Schematic illustration of XR games",
+    "themes": [
+      {
+        "id": "vr-sickness",
+        "title": "VR Sickness Mitigation",
+        "description": "Developing and evaluating techniques to reduce VR sickness and enable more comfortable immersive experiences.",
+        "url": "/research/vr-sickness/"
+      },
+      {
+        "id": "game-factor",
+        "title": "Performance and Experience Factors",
+        "description": "Investigating how technical factors such as resolution and frame rate influence players' task performance, perception, and gameplay experience.",
+        "url": "/research/game-factor/"
+      },
+      {
+        "id": "novel-game-design",
+        "title": "Novel VR Game Design",
+        "description": "Exploring innovative gameplay mechanics, interaction techniques, and game experiences enabled by VR technologies.",
+        "url": "/research/novel-game/"
+      }
+    ]
+  },
+  {
+    "id": "knowledge",
+    "title": "XR for Knowledge Work",
+    "description": "Investigating spatial interfaces for working with information, tools, and other people.",
+    "image": "/assets/img/research/xr-for-knowledge-work.png",
+    "image_alt": "Schematic illustration of XR for knowledge work",
+    "themes": [
+      {
+        "id": "spatial-workspaces",
+        "title": "Spatial Workspace Interaction",
+        "description": "Designing and evaluating interactions that enhance user productivity and experience across devices and realities in XR workspaces.",
+        "url": "/research/spatial-workspaces/"
+      },
+      {
+        "id": "text-edition",
+        "title": "Text Entry and Editing",
+        "description": "Designing and evaluating techniques to improve text entry efficiency, editing performance, and usability in XR environments.",
+        "url": "/research/text-edition/"
+      },
+      {
+        "id": "collaboration",
+        "title": "Collaborative Work",
+        "description": "Developing and evaluating techniques to facilitate communication, coordination, and collaboration in XR workspaces.",
+        "url": "/research/collaboration/"
+      },
+      {
+        "id": "novel-interaction",
+        "title": "Novel Interaction Design",
+        "description": "Exploring novel interaction methods, devices, and workflows to enhance productivity, usability, and comfort in XR knowledge work.",
+        "url": "/research/novel-interaction/"
+      }
+    ]
+  }
+]

@@ -1,0 +1,12 @@
+---
+layout: page
+---
+
+{{ content }}
+
+<h2>related publications</h2>
+<div class="publications">
+  {% markdown_publications --group_by none %}
+</div>
+
+<a href="{{ '/research/' | relative_url }}#{{ page.area_id }}">Back to research</a>
