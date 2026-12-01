@@ -21,7 +21,7 @@ bold_name: Rongkai Shi
 asterisk_name:
   - Jianbin Song
   - Rongkai Shi
-website_selected: true
+website_selected: false
 website_thumbnail: Song2024ExploringControllerbasedTechniques.jpg
 website_pdf: Song2024ExploringControllerbasedTechniques.pdf
 ---

@@ -8,10 +8,6 @@ publication_set: collaboration
 nav: false
 ---
 
-Supporting shared awareness and coordinated work in virtual environments.
+Collaborative XR workspaces enable people to communicate and act on shared information in co-located or remote spatial environments. Effective collaboration requires participants to understand their partners' intentions, recognize their actions, and coordinate who can modify shared content. Spatial separation, differing viewpoints, and communication delays can make it difficult to maintain this shared understanding. I have collaborated with researchers on this topic. We examined how interfaces convey presence and activity, how people establish joint attention, and how systems manage simultaneous actions. Language support presents an additional challenge, as reading translated speech can compete with observing a speaker's facial expressions and gestures. Addressing these issues can support activities such as joint design, discussion, and problem-solving, in which the success of an individual action depends on how well collaborators understand and respond to one another.
 
-<!-- Move this figure placeholder between any paragraphs. When ready, replace
-the div below with a Markdown image (remove the surrounding comment to use it):
-![Describe the figure]({{ '/assets/img/research/your-figure.png' | relative_url }}){: .img-fluid}
--->
-<div aria-hidden="true" style="aspect-ratio: 3 / 1; margin: 1rem 0; border: 1px dashed var(--global-divider-color); border-radius: .25rem;"></div>
+I will continue this line of research by developing and evaluating techniques that support communication, coordination, and collaboration in XR workspaces.

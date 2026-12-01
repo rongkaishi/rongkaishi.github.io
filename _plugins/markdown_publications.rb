@@ -13,6 +13,7 @@ module Jekyll
       return @markdown_bibliography if @markdown_bibliography
       @record_bibtex = {}
       @record_dates = {}
+      @record_asterisk_names = {}
       bib = BibTeX::Bibliography.new
       paths = Dir[File.join(site.source, '_bibliography', '*.md')].sort
       raise 'No publication Markdown records found directly in _bibliography' if paths.empty?
@@ -66,6 +67,7 @@ module Jekyll
           date = meta['scholar_date'].to_s.strip
           @record_dates[id] = publication_order(date.empty? ? entry[:year].to_s : date, id)
           entry[:publication_year] = (-@record_dates[id].first).to_s
+          @record_asterisk_names[id] = Array(meta['asterisk_name']).map { |name| name.to_s.strip }.reject(&:empty?)
           @record_bibtex[id] = raw
           bib.add(entry) if !@publication_set || Array(meta['sets']).include?(@publication_set)
         rescue StandardError => e
@@ -98,7 +100,8 @@ module Jekyll
     end
 
     def liquidify(entry)
-      super.merge('record_bibtex' => @record_bibtex.fetch(entry.key.to_s))
+      super.merge('record_bibtex' => @record_bibtex.fetch(entry.key.to_s),
+                  'asterisk_names' => @record_asterisk_names.fetch(entry.key.to_s))
     end
   end
 end

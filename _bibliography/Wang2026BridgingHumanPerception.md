@@ -4,7 +4,8 @@ id: Wang2026BridgingHumanPerception
 category: journal
 year: 2026
 include: false
-sets: []
+sets:
+  - game_performance_factor
 title: "Bridging human perception and virtual reality: Toward a vision-oriented framework for immersive displays"
 authors:
   - Jialin Wang

@@ -15,7 +15,7 @@
       {
         "id": "gestural",
         "title": "Gestural Interaction",
-        "description": "Designing and evaluating gesture-based techniques and gesture vocabularies across VR tasks.",
+        "description": "Designing and evaluating gesture-based techniques and gesture vocabularies across XR tasks.",
         "url": "/research/gestural/"
       },
       
@@ -23,7 +23,7 @@
       {
         "id": "multimodal",
         "title": "Multimodal Interaction",
-        "description": "Combining input or feedback modalities to enable more effective VR interactions.",
+        "description": "Combining input or feedback modalities to enable more effective XR interactions.",
         "url": "/research/multimodal/"
       },
       {
@@ -31,33 +31,6 @@
         "title": "Motor Performance Modeling",
         "description": "Developing explanatory and predictive models of pointing, steering, movement accuracy, and related motor behavior.",
         "url": "/research/motor/"
-      }
-    ]
-  },
-  {
-    "id": "games",
-    "title": "XR Games",
-    "description": "Exploring how embodied interaction can support engaging and comfortable VR play.",
-    "image": "/assets/img/research/xr-games.png",
-    "image_alt": "Schematic illustration of XR games",
-    "themes": [
-      {
-        "id": "vr-sickness",
-        "title": "VR Sickness Mitigation",
-        "description": "Developing and evaluating techniques to reduce VR sickness and enable more comfortable immersive experiences.",
-        "url": "/research/vr-sickness/"
-      },
-      {
-        "id": "game-factor",
-        "title": "Performance and Experience Factors",
-        "description": "Investigating how technical factors such as resolution and frame rate influence players' task performance, perception, and gameplay experience.",
-        "url": "/research/game-factor/"
-      },
-      {
-        "id": "novel-game-design",
-        "title": "Novel VR Game Design",
-        "description": "Exploring innovative gameplay mechanics, interaction techniques, and game experiences enabled by VR technologies.",
-        "url": "/research/novel-game/"
       }
     ]
   },
@@ -91,6 +64,33 @@
         "title": "Novel Interaction Design",
         "description": "Exploring novel interaction methods, devices, and workflows to enhance productivity, usability, and comfort in XR knowledge work.",
         "url": "/research/novel-interaction/"
+      }
+    ]
+  },
+  {
+    "id": "games",
+    "title": "XR Games",
+    "description": "Exploring how embodied interaction can support engaging and comfortable XR play.",
+    "image": "/assets/img/research/xr-games.png",
+    "image_alt": "Schematic illustration of XR games",
+    "themes": [
+      {
+        "id": "vr-sickness",
+        "title": "VR Sickness Mitigation",
+        "description": "Developing and evaluating techniques to reduce VR sickness and enable more comfortable immersive experiences.",
+        "url": "/research/vr-sickness/"
+      },
+      {
+        "id": "game-factor",
+        "title": "Performance and Experience Factors",
+        "description": "Investigating how technical factors such as resolution and frame rate influence players' task performance, perception, and gameplay experience.",
+        "url": "/research/game-factor/"
+      },
+      {
+        "id": "novel-game-design",
+        "title": "Novel XR Game Design",
+        "description": "Exploring innovative gameplay mechanics, interaction techniques, and game experiences enabled by XR technologies.",
+        "url": "/research/novel-game/"
       }
     ]
   }

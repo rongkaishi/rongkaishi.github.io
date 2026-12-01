@@ -116,6 +116,10 @@ cv:
 
     Awards:
       - title: Honorable Mention Awards
+        date: 2026
+        awarder: ACM ISS
+
+      - title: Honorable Mention Awards
         date: 2024
         awarder: ACM ISS
 

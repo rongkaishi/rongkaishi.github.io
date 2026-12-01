@@ -6,6 +6,7 @@ year: 2026
 include: false
 sets:
   - selection_manipulation
+  - multi-modality
 title: "Optimal Raycast Selection Feedback in VR for Older Adults: A Design and Analysis Study"
 authors:
   - Yushi Wei

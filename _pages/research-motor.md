@@ -8,10 +8,4 @@ publication_set: motor_performance
 nav: false
 ---
 
-Developing explanatory and predictive models of pointing, steering, movement accuracy, and related motor behavior.
-
-<!-- Move this figure placeholder between any paragraphs. When ready, replace
-the div below with a Markdown image (remove the surrounding comment to use it):
-![Describe the figure]({{ '/assets/img/research/your-figure.png' | relative_url }}){: .img-fluid}
--->
-<div aria-hidden="true" style="aspect-ratio: 3 / 1; margin: 1rem 0; border: 1px dashed var(--global-divider-color); border-radius: .25rem;"></div>
+Motor performance modeling helps us understand how people move when they use an interface and predict how well they'll perform. Pointing at a target or steering an object along a path often involves a trade-off between speed and accuracy. Fitts' law, for instance, links pointing time to the size of a target and how far away it is. In XR, we also need to consider how physical movements translate into actions in 3D, how quickly and smoothly the system responds, and how gaze affects where a selection lands. Controlled experiments help us build models that designers can use to size targets, compare interaction techniques, and adjust task difficulty. All of my research in this area has grown out of my collaboration with <a href="https://yushi-wei.github.io/">Yushi Wei</a>, and some of the early work drew on <a href="https://www.difeng.me/">Difeng Yu</a>'s contributions and ideas.
