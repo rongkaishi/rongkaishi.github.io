@@ -1,0 +1,52 @@
+/* Palette derived from the three research figures; loaded only for site_palette: research.
+   Keep the original al-folio styles intact. Dark mode uses lighter accents for contrast. */
+:root {
+  --global-bg-color: #ffffff;
+  --global-text-color: #18334d;
+  --global-text-color-light: #50667a;
+  --global-theme-color: #007b91;
+  --global-hover-color: #06305b;
+  --global-hover-text-color: #ffffff;
+  --global-divider-color: #d6e5ed;
+  --global-card-bg-color: #ffffff;
+  --global-code-bg-color: #f0f7fa;
+  --global-footer-bg-color: #062b50;
+  --global-footer-text-color: #d9eaf2;
+  --global-footer-link-color: #ffffff;
+  --global-highlight-color: #ad5700;
+  --global-newsletter-bg-color: #f0f7fa;
+  --global-newsletter-text-color: #18334d;
+  --research-heading: #062b50;
+  --research-orange: #ff9800;
+  --research-surface: #f3fafc;
+  --research-focus: #ad5700;
+}
+html[data-theme="dark"] {
+  --global-bg-color: #0c1b2a;
+  --global-text-color: #e1edf4;
+  --global-text-color-light: #a5bdce;
+  --global-theme-color: #55cee2;
+  --global-hover-color: #a0e7f1;
+  --global-hover-text-color: #0c1b2a;
+  --global-divider-color: #30495d;
+  --global-card-bg-color: #13283a;
+  --global-code-bg-color: #13283a;
+  --global-footer-bg-color: #081420;
+  --global-footer-text-color: #a5bdce;
+  --global-footer-link-color: #e1edf4;
+  --global-highlight-color: #ffb454;
+  --global-newsletter-bg-color: #13283a;
+  --global-newsletter-text-color: #e1edf4;
+  --research-heading: #d7ebfa;
+  --research-orange: #ffb454;
+  --research-surface: #13283a;
+  --research-focus: #ffb454;
+}
+h1, h2, h3, h4, h5, h6 { color: var(--research-heading); }
+a:focus-visible, button:focus-visible { outline: 2px solid var(--research-focus); outline-offset: 3px; }
+::selection { background: #bcecf4; color: #062b50; }
+.research-area { border-top: 3px solid var(--global-theme-color); }
+.research-theme { background: var(--global-card-bg-color); }
+.research-theme:hover { background: var(--research-surface); }
+.research-theme strong span { color: var(--research-orange); }
+.research-theme:focus-visible { outline-color: var(--research-focus); }
