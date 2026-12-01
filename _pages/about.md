@@ -3,7 +3,7 @@ layout: about
 title: about
 permalink: /
 subtitle: >-
-  <a href="mailto:example@email.com">Email <span aria-hidden="true" style="font-size: 0.8em;">↗</span></a> · <a href="https://scholar.google.com/citations?user=0VF4NWIAAAAJ&hl=en">Google Scholar <span aria-hidden="true" style="font-size: 0.8em;">↗</span></a> · <a href="https://orcid.org/0000-0001-8845-6034">ORCiD <span aria-hidden="true" style="font-size: 0.8em;">↗</span></a> · <a href="https://www.linkedin.com/in/rongkai-shi-aa64862a0/">LinkedIn <span aria-hidden="true" style="font-size: 0.8em;">↗</span></a>
+  <a href="mailto:rongkaishi@hkust-gz.edu.cn">Email <span aria-hidden="true" style="font-size: 0.8em;">↗</span></a> · <a href="https://scholar.google.com/citations?user=0VF4NWIAAAAJ&hl=en">Google Scholar <span aria-hidden="true" style="font-size: 0.8em;">↗</span></a> · <a href="https://orcid.org/0000-0001-8845-6034">ORCiD <span aria-hidden="true" style="font-size: 0.8em;">↗</span></a> · <a href="https://www.linkedin.com/in/rongkai-shi-aa64862a0/">LinkedIn <span aria-hidden="true" style="font-size: 0.8em;">↗</span></a>
 
 profile:
   align: right
@@ -32,4 +32,4 @@ I am a postdoctoral fellow in the <a href="https://fit-awe.github.io/index.html"
 
 I conduct research in the field of <b>Human-Computer Interaction (HCI)</b>. My research explores how people interact with <b>eXtended Reality (XR)</b> systems to work, create, and play. I design and evaluate interaction techniques that improve performance and user experience in complex tasks, spanning from manipulating virtual objects to organizing spatial workspaces and playing immersive games. I am particularly interested in how different devices and input modalities can work together to support these activities.
 
-<strong style="color: var(--global-theme-color);">I am now actively seeking assistant professor positions starting in Fall 2027!</strong> If my research aligns with opportunities in your department, I would welcome the chance to connect. Please [get in touch](mailto:rongkaishi@hkust-gz.edu.cn)!
+<b>I am now actively seeking assistant professor positions starting in Fall 2027!</b> If my research aligns with opportunities in your department, I would welcome the chance to connect. Please [get in touch](mailto:rongkaishi@hkust-gz.edu.cn)!
