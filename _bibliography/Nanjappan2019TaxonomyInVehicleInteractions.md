@@ -50,7 +50,6 @@ DOI = {10.3390/mti3020033}
 }
 ```
 
-
 ## Maintenance notes
 
 `$= await dv.view("Publications/Views/bibtex-citation")` `$= await dv.view("Publications/Views/venue-ranking", { venue: dv.current().venue_id ?? dv.current().venue })`

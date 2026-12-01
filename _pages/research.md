@@ -32,7 +32,6 @@ I study how people interact with eXtended Reality (XR) systems to work, create, 
 
 My work integrates interaction design and prototype development with empirical evaluation. I investigate task steps and constraints, develop interaction techniques, and assess their performance alongside workload, comfort, and user experience. This approach has generated contributions in three related areas: <b>XR Interaction Techniques, XR for Knowledge Work, and XR Games</b>.
 
-
 <div class="research-areas">
 {% for area in site.data.research %}
   <section class="research-area" id="{{ area.id }}" aria-labelledby="{{ area.id }}-title">

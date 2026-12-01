@@ -30,11 +30,9 @@ website_pdf: Song2024ExploringControllerbasedTechniques.pdf
 
 `$= await dv.view("Publications/Views/bibtex-citation")` \*Equal Contribution. `$= await dv.view("Publications/Views/venue-ranking", { venue: dv.current().venue_id ?? dv.current().venue })`
 
-
 ## Chinese
 
 `$= await dv.view("Publications/Views/bibtex-citation")` \*共同第一作者. `$= await dv.view("Publications/Views/venue-ranking", { venue: dv.current().venue_id ?? dv.current().venue })`
-
 
 ## BibTex
 
@@ -51,6 +49,4 @@ website_pdf: Song2024ExploringControllerbasedTechniques.pdf
 }
 ```
 
-
 ## Maintenance notes
-

@@ -35,8 +35,8 @@ website_pdf: ""
 ```bibtex
 @INPROCEEDINGS{Shi2019StudentsAccessPattems,
   author={Shi, Rongkai and Nanjappan, Vijayakumar and Liang, Hai-Ning and Zhang, Shiyun and Ma, Jieming and Wong, Kok-Hoe},
-  booktitle={2019 IEEE International Conference on Engineering, Technology and Education (TALE)}, 
-  title={Student’s Access Pattems of a Moodle-based Course Management System: A Case Study of a Large Entry Level Programming Class}, 
+  booktitle={2019 IEEE International Conference on Engineering, Technology and Education (TALE)},
+  title={Student’s Access Pattems of a Moodle-based Course Management System: A Case Study of a Large Entry Level Programming Class},
   year={2019},
   location={Yogyakarta, Indonesia},
   pages={1-7},
@@ -44,7 +44,6 @@ website_pdf: ""
   abstract={With the wide adoption of Course Management Systems (CMSs) and their availability on different types of devices, students can access their course content anytime, anywhere and stay up to date with their modules on a frequent basis. The continued growth in the volume of data allows us to apply learning analytics strategies to understand patterns of access and students’ online behavior. Our aim is to analyze the use of online materials in a Moodle-based CMS by students to identify their usage patterns. To do this, we systematically collected and analyzed students’ access of the course materials related to two coursework assessments in a large programming course for entry level students across two years. Our results indicate that students’ access of the course materials significantly impact on their assignment scores. There are also differences in students’ access based on their gender and STEM/Non-STEM backgrounds. Based on our results, we derive suggestions for how to improve the learning experience of students in CMSs.}
 }
 ```
-
 
 ## Maintenance notes
 

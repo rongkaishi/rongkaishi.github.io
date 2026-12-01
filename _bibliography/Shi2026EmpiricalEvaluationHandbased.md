@@ -23,11 +23,11 @@ website_pdf: Shi2026EmpiricalEvaluationHandbased.pdf
 
 ## English
 
-`$= await dv.view("Publications/Views/bibtex-citation")` `$= await dv.view("Publications/Views/venue-ranking", { venue: dv.current().venue_id ?? dv.current().venue })` 
+`$= await dv.view("Publications/Views/bibtex-citation")` `$= await dv.view("Publications/Views/venue-ranking", { venue: dv.current().venue_id ?? dv.current().venue })`
 
 ## Chinese
 
-`$= await dv.view("Publications/Views/bibtex-citation")` `$= await dv.view("Publications/Views/venue-ranking", { venue: dv.current().venue_id ?? dv.current().venue })` 
+`$= await dv.view("Publications/Views/bibtex-citation")` `$= await dv.view("Publications/Views/venue-ranking", { venue: dv.current().venue_id ?? dv.current().venue })`
 
 ## BibTex
 
@@ -52,7 +52,6 @@ keywords = {Extended reality, Head-mounted displays, Virtual displays, Interacti
 }
 
 ```
-
 
 ## Maintenance notes
 

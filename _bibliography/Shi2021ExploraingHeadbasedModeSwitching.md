@@ -34,8 +34,8 @@ website_pdf: Shi2021ExploraingHeadbasedModeSwitching.pdf
 ```bibtex
 @INPROCEEDINGS{Shi2021ExploraingHeadbasedModeSwitching,
   author={Shi, Rongkai and Zhu, Nan and Liang, Hai-Ning and Zhao, Shengdong},
-  booktitle={2021 IEEE International Symposium on Mixed and Augmented Reality (ISMAR)}, 
-  title={Exploring Head-based Mode-Switching in Virtual Reality}, 
+  booktitle={2021 IEEE International Symposium on Mixed and Augmented Reality (ISMAR)},
+  title={Exploring Head-based Mode-Switching in Virtual Reality},
   year={2021},
   location={Bari, Italy},
   pages={118-127},
@@ -44,8 +44,6 @@ website_pdf: Shi2021ExploraingHeadbasedModeSwitching.pdf
 }
 ```
 
-
 ## Maintenance notes
 
 `$= await dv.view("Publications/Views/bibtex-citation")` `$= await dv.view("Publications/Views/venue-ranking", { venue: dv.current().venue_id ?? dv.current().venue })`
-

@@ -146,7 +146,9 @@
 
           <a class="anchor" id="{{ section_title | slugify }}"></a>
           <div class="card mt-3 p-3">
-            <h3 class="card-title font-weight-medium">{% if section_title == 'Awards' %}Honors and Awards{% else %}{{ section_title }}{% endif %}</h3>
+            <h3 class="card-title font-weight-medium">
+              {% if section_title == 'Awards' %}Honors and Awards{% else %}{{ section_title }}{% endif %}
+            </h3>
             <div>
               {% if section_title == 'Education' %}
                 {% assign entries = section_entries | al_cv_sort_by_date %}

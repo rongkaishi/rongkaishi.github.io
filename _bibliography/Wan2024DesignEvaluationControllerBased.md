@@ -37,8 +37,8 @@ website_pdf:
 ```bibtex
 @ARTICLE{Wan2024DesignEvaluationControllerBased,
   author={Wan, Tingjie and Wei, Yushi and Shi, Rongkai and Shen, Junxiao and Kristensson, Per Ola and Atkinson, Katie and Liang, Hai-Ning},
-  journal={IEEE Transactions on Visualization and Computer Graphics}, 
-  title={Design and Evaluation of Controller-Based Raycasting Methods for Efficient Alphanumeric and Special Character Entry in Virtual Reality}, 
+  journal={IEEE Transactions on Visualization and Computer Graphics},
+  title={Design and Evaluation of Controller-Based Raycasting Methods for Efficient Alphanumeric and Special Character Entry in Virtual Reality},
   year={2024},
   volume={30},
   number={9},
@@ -49,7 +49,6 @@ website_pdf:
 }
 
 ```
-
 
 ## Maintenance notes
 

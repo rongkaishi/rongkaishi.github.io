@@ -22,12 +22,15 @@ website_pdf: Zhang2024DesigningStickBased.pdf
 ---
 
 ## English
-`$= await dv.view("Publications/Views/bibtex-citation")` 
+
+`$= await dv.view("Publications/Views/bibtex-citation")`
 
 ## Chinese
-`$= await dv.view("Publications/Views/bibtex-citation")` 
+
+`$= await dv.view("Publications/Views/bibtex-citation")`
 
 ## BibTex
+
 ```bibtex
 @inproceedings{Zhang2024DesigningStickBased,
 author = {Zhang, Yaying and Shi, Rongkai and Liang, Hai-Ning},
@@ -48,7 +51,6 @@ series = {CHI EA '24}
 }
 ```
 
-
-
 ## Maintenance Note
+
 `$= await dv.view("Publications/Views/bibtex-citation")` `$= await dv.view("Publications/Views/venue-ranking", { venue: dv.current().venue_id ?? dv.current().venue })`

@@ -54,7 +54,6 @@ keywords = {virtual navigation, target reticule, games, field of view reduction,
 }
 ```
 
-
 ## Maintenance notes
 
 `$= await dv.view("Publications/Views/bibtex-citation")` `$= await dv.view("Publications/Views/venue-ranking", { venue: dv.current().venue_id ?? dv.current().venue })`

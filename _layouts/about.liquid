@@ -2,7 +2,9 @@
 layout: default
 ---
 <style>
-  .about-page .profile { width: min(40vw, 190px); }
+  .about-page .profile {
+    width: min(40vw, 190px);
+  }
 </style>
 <div class="post about-page">
   <header class="post-header">
@@ -14,7 +16,9 @@ layout: default
         {{ site.title }}
       {% endif %}
     </h1>
-    {% if page.subtitle %}<p class="desc">{{ page.subtitle }}</p>{% endif %}
+    {% if page.subtitle %}
+      <p class="desc">{{ page.subtitle }}</p>
+    {% endif %}
   </header>
 
   <article>
@@ -28,7 +32,7 @@ layout: default
             {% assign profile_image_class = 'img-fluid z-depth-1
       rounded' %}
           {% endif %}
-          {% assign sizes = "(max-width: 480px) 40vw, 190px" %}
+          {% assign sizes = '(max-width: 480px) 40vw, 190px' %}
           {%
             include figure.liquid loading="eager" path=profile_image_path class=profile_image_class sizes=sizes alt=page.profile.image
             cache_bust=true

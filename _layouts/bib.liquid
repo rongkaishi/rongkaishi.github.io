@@ -205,7 +205,9 @@
     </div>
     <div class="periodical">
       {{ entry.note | strip }}
-      {% if entry.asterisk_names.size > 0 %}<span class="equal-contribution">(*equal contribution)</span>{% endif %}
+      {% if entry.asterisk_names.size > 0 -%}
+        <span class="equal-contribution">(*equal contribution)</span>
+      {%- endif %}
     </div>
 
     <!-- Links/Buttons -->
@@ -400,7 +402,9 @@
     {% if entry.bibtex_show %}
       <!-- Hidden bibtex block -->
       <div class="bibtex hidden">
-        {% highlight bibtex %}{% if entry.record_bibtex %}{{- entry.record_bibtex -}}{% else %}{{- entry.bibtex | hideCustomBibtex -}}{% endif %}{% endhighlight %}
+        {% highlight bibtex -%}
+        {%- if entry.record_bibtex %}{{- entry.record_bibtex -}}{% else %}{{- entry.bibtex | hideCustomBibtex -}}{% endif -%}
+      {% endhighlight %}
       </div>
     {% endif %}
 

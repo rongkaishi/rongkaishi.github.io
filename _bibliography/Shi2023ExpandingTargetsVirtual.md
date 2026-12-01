@@ -36,8 +36,8 @@ website_pdf: Shi2023ExpandingTargetsVirtual.pdf
 ```bibtex
 @INPROCEEDINGS{Shi2023ExpandingTargetsVirtual,
   author={Shi, Rongkai and Wei, Yushi and Li, Yue and Yu, Lingyun and Liang, Hai-Ning},
-  booktitle={2023 IEEE International Symposium on Mixed and Augmented Reality Adjunct (ISMAR-Adjunct)}, 
-  title={Expanding Targets in Virtual Reality Environments: A Fitts’ Law Study}, 
+  booktitle={2023 IEEE International Symposium on Mixed and Augmented Reality Adjunct (ISMAR-Adjunct)},
+  title={Expanding Targets in Virtual Reality Environments: A Fitts’ Law Study},
   year={2023},
   location={Sydney, Australia},
   pages={615-618},
@@ -46,7 +46,6 @@ website_pdf: Shi2023ExpandingTargetsVirtual.pdf
   abstract={Target pointing selection is a fundamental task. According to Fitts’ law, users need more time to select targets with smaller sizes. Expanding the target to a larger size is a practical approach that can facilitate pointing selection. It has been well-examined and -deployed in 2D user interfaces. However, limited research has investigated target expansion methods using an immersive virtual reality (VR) head-mounted display (HMD). In this work, we aimed to fill this gap by conducting a user study using ISO 9241-411 multi-directional pointing task to examine the effect of target expansion on target selection performance in VR HMD. Based on our results, we found that compared to not expanding the target, expanding the target width by 1.5 and 2.5 times during the movement can significantly reduce the selection time. We hope that the design and results derived from the study can help frame future work.}
 }
 ```
-
 
 ## Maintenance notes
 

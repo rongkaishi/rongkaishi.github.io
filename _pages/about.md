@@ -28,8 +28,6 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
-
-
 I am a postdoctoral fellow in the <a href="https://fit-awe.github.io/index.html">FIT-AWE Lab</a> at the Hong Kong University of Science and Technology (Guangzhou). I received my PhD in Computer Science from the University of Liverpool in June 2024, under the supervision of <a href="https://fit-awe.github.io/members/haining-liang/">Prof. Hai-Ning Liang</a>. Previously, I completed my undergraduate studies at Xi'an Jiaotong-Liverpool University and the University of Liverpool.
 
 I conduct research in the field of <b>Human-Computer Interaction (HCI)</b>. My research explores how people interact with <b>eXtended Reality (XR)</b> systems to work, create, and play. I design and evaluate interaction techniques that improve performance and user experience in complex tasks, spanning from manipulating virtual objects to organizing spatial workspaces and playing immersive games. I am particularly interested in how different devices and input modalities can work together to support these activities.

@@ -24,7 +24,6 @@ website_thumbnail: "Wei2025EvaluatingModelingEffect.jpg"
 website_pdf: ""
 ---
 
-
 ## English
 
 `$= await dv.view("Publications/Views/bibtex-citation")` `$= await dv.view("Publications/Views/venue-ranking", { venue: dv.current().venue_id ?? dv.current().venue })`
@@ -38,8 +37,8 @@ website_pdf: ""
 ```bibtex
 @ARTICLE{Wei2025EvaluatingModelingEffect,
   author={Wei, Yushi and Shi, Rongkai and Batmaz, Anil Ufuk and Li, Yue and Huang, Mengjie and Yang, Rui and Liang, Hai-Ning},
-  journal={IEEE Transactions on Visualization and Computer Graphics}, 
-  title={Evaluating and Modeling the Effect of Frame Rate on Steering Performance in Virtual Reality}, 
+  journal={IEEE Transactions on Visualization and Computer Graphics},
+  title={Evaluating and Modeling the Effect of Frame Rate on Steering Performance in Virtual Reality},
   year={2025},
   volume={31},
   number={9},
@@ -49,7 +48,6 @@ website_pdf: ""
   abstract={Prior work has shown that frame rate significantly influences user behavior in fast-response tasks in 2D and 3D contexts. However, its impact on a steering task, which involves navigating an object along a path from the start to the end, remains relatively unexplored, especially in the context of virtual reality (VR). This task is considered a typical non-fast-response activity, as it does not demand rapid reactions within a limited time frame. Our work aims to understand and model users’ steering behavior and predict movement time with different task complexities and frame rates in VR environments. We first conducted a user study to collect user behavior in a steering task with four factors: frame rate, path length, width, and radius of curvature. Based on the results, we then quantified the effects of frame rate and built two predictive models. Our models exhibited the best fit (r2>0.957) and over 17% improvement in prediction accuracy for movement time compared to existing models. Our models’ robustness was further validated by applying them to predict steering performance with different VR tasks and frame rates. The two models keep the best predictability for both movement time and speed.}
 }
 ```
-
 
 ## Maintenance notes
 

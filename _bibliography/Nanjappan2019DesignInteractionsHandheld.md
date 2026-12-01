@@ -35,7 +35,7 @@ website_pdf: ""
 ## BibTex
 
 ```bibtex
-  
+
 
 @Article{Nanjappan2019DesignInteractionsHandheld,
   AUTHOR = {Nanjappan, Vijayakumar and Shi, Rongkai and Liang, Hai-Ning and Xiao, Haoru and Lau, Kim King-Tong and Hasan, Khalad},
@@ -51,7 +51,6 @@ website_pdf: ""
   DOI = {10.3390/app9153177}
 }
 ```
-
 
 ## Maintenance notes
 

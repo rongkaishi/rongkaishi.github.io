@@ -38,7 +38,7 @@ cv:
 
       - institution: Xi'an Jiaotong Liverpool University & University of Liverpool
         # location: Suzhou, China
-        # area: 
+        # area:
         studyType: B.Man. & B.Sc. in Information Management and Information Systems
         start_date: 2015
         end_date: 2019
@@ -50,7 +50,7 @@ cv:
         position: Postdoctoral Fellow
         location: Guangzhou, China
         start_date: 2024
-        end_date: 
+        end_date:
         # summary: Teaching at Palmer Physical Laboratory (now 302 Frist Campus Center). While not a professor at Princeton, I associated with the physics professors and continued to give lectures on campus.
         highlights:
           - Contributed to seven full papers, one demo, and two patents.
@@ -74,11 +74,9 @@ cv:
         location: Suzhou, China
         start_date: 2019
         end_date: 2020, 2023
-        highlights: 
+        highlights:
           - Assisted in mentoring three MRes and two BSc students, contributing to five publications, with two MRes students subsequently pursuing PhD studies.
           - Worked on a government-funded research project "Gaming Technologies for the Aging Population.
-
-
 
     # Volunteer:
     #   - company: People's Climate March
@@ -155,7 +153,6 @@ cv:
         date: 2017
         awarder: IBSS, XJTLU
 
-
     # Publications:
     #   - title: Zur Elektrodynamik bewegter Körper
     #     authors:
@@ -193,7 +190,7 @@ cv:
 
       - name: English
         summary: "Fluent (working language)"
-      
+
       - name: Hokkien
         summary: "Native speaker"
 
@@ -212,11 +209,11 @@ cv:
 # Method Rapid Prototyping, Mixed-methods Research, Inferential Statistical, Thematic Analysis, Experimental
 # Design, Usability Evaluation, Performance Modeling.
 
-    # Projects:
-    #   - name: Quantum Computing
-    #     summary: Quantum computing is the use of quantum-mechanical phenomena such as superposition and entanglement to perform computation. Computers that perform quantum computations are known as quantum computers.
-    #     highlights:
-    #       - Quantum Teleportation
-    #       - Quantum Cryptography
-    #     start_date: 2018-01-01
-    #     end_date: 2018-01-01
+# Projects:
+#   - name: Quantum Computing
+#     summary: Quantum computing is the use of quantum-mechanical phenomena such as superposition and entanglement to perform computation. Computers that perform quantum computations are known as quantum computers.
+#     highlights:
+#       - Quantum Teleportation
+#       - Quantum Cryptography
+#     start_date: 2018-01-01
+#     end_date: 2018-01-01

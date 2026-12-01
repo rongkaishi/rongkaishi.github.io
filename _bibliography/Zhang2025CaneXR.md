@@ -24,12 +24,15 @@ website_pdf: ""
 ---
 
 ## English
+
 `$= await dv.view("Publications/Views/bibtex-citation")`
 
 ## Chinese
+
 `$= await dv.view("Publications/Views/bibtex-citation")`
 
 ## BibTex
+
 ```bibtex
 @inproceedings{Zhang2025CaneXR,
 author = {Zhang, Yaying and Li, Ziming and Shi, Rongkai and Jones, Brennan and Liang, Hai-Ning},
@@ -50,6 +53,6 @@ series = {CHI EA '25}
 }
 ```
 
-
 ## Maintenance Note
+
 `$= await dv.view("Publications/Views/venue-ranking", { venue: dv.current().venue_id ?? dv.current().venue })`

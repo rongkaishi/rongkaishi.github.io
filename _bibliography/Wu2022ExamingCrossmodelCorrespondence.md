@@ -48,9 +48,6 @@ ABSTRACT={This research explores the cross-modal correspondence effect of ambien
 }
 ```
 
-
 ## Maintenance notes
 
 `$= await dv.view("Publications/Views/bibtex-citation")` `$= await dv.view("Publications/Views/venue-ranking", { venue: dv.current().venue_id ?? dv.current().venue })`
-
-

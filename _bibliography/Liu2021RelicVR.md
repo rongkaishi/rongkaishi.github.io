@@ -25,11 +25,11 @@ website_pdf: Liu2021RelicVR.pdf
 
 ## English
 
-`$= await dv.view("Publications/Views/bibtex-citation")` 
+`$= await dv.view("Publications/Views/bibtex-citation")`
 
 ## Chinese
 
-`$= await dv.view("Publications/Views/bibtex-citation")` 
+`$= await dv.view("Publications/Views/bibtex-citation")`
 
 ## BibTex
 
@@ -53,7 +53,6 @@ series = {CHI PLAY '21}
 }
 
 ```
-
 
 ## Maintenance notes
 

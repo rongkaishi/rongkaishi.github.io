@@ -20,11 +20,11 @@ website_pdf: Shi2026EnablingTouchGesture.pdf
 
 ## English
 
-`$= await dv.view("Publications/Views/bibtex-citation")` `$= await dv.view("Publications/Views/venue-ranking", { venue: dv.current().venue_id ?? dv.current().venue })` 
+`$= await dv.view("Publications/Views/bibtex-citation")` `$= await dv.view("Publications/Views/venue-ranking", { venue: dv.current().venue_id ?? dv.current().venue })`
 
 ## Chinese
 
-`$= await dv.view("Publications/Views/bibtex-citation")` `$= await dv.view("Publications/Views/venue-ranking", { venue: dv.current().venue_id ?? dv.current().venue })` 
+`$= await dv.view("Publications/Views/bibtex-citation")` `$= await dv.view("Publications/Views/venue-ranking", { venue: dv.current().venue_id ?? dv.current().venue })`
 
 ## BibTex
 
@@ -47,7 +47,6 @@ location = {Turin, Italy},
 series = {ISS Companion '26}
 }
 ```
-
 
 ## Maintenance notes
 

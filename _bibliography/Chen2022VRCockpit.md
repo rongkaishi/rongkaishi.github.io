@@ -36,8 +36,8 @@ website_pdf: Chen2022VRCockpit.pdf
 ```bibtex
 @INPROCEEDINGS{Chen2022VRCockpit,
   author={Chen, Hao and Shi, Rongkai and Monteiro, Diego and Baghaei, Nilufar and Liang, Hai-Ning},
-  booktitle={2022 IEEE Conference on Games (CoG)}, 
-  title={VRCockpit: Mitigating Simulator Sickness in VR Games Using Multiple Egocentric 2D View Frames}, 
+  booktitle={2022 IEEE Conference on Games (CoG)},
+  title={VRCockpit: Mitigating Simulator Sickness in VR Games Using Multiple Egocentric 2D View Frames},
   year={2022},
   location={Beijing, China},
   pages={80-87},
@@ -46,7 +46,6 @@ website_pdf: Chen2022VRCockpit.pdf
 }
 
 ```
-
 
 ## Maintenance notes
 
