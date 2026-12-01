@@ -42,11 +42,35 @@ html[data-theme="dark"] {
   --research-surface: #13283a;
   --research-focus: #ffb454;
 }
-h1, h2, h3, h4, h5, h6 { color: var(--research-heading); }
-a:focus-visible, button:focus-visible { outline: 2px solid var(--research-focus); outline-offset: 3px; }
-::selection { background: #bcecf4; color: #062b50; }
-.research-area { border-top: 3px solid var(--global-theme-color); }
-.research-theme { background: var(--global-card-bg-color); }
-.research-theme:hover { background: var(--research-surface); }
-.research-theme strong span { color: var(--research-orange); }
-.research-theme:focus-visible { outline-color: var(--research-focus); }
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  color: var(--research-heading);
+}
+a:focus-visible,
+button:focus-visible {
+  outline: 2px solid var(--research-focus);
+  outline-offset: 3px;
+}
+::selection {
+  background: #bcecf4;
+  color: #062b50;
+}
+.research-area {
+  border-top: 3px solid var(--global-theme-color);
+}
+.research-theme {
+  background: var(--global-card-bg-color);
+}
+.research-theme:hover {
+  background: var(--research-surface);
+}
+.research-theme strong span {
+  color: var(--research-orange);
+}
+.research-theme:focus-visible {
+  outline-color: var(--research-focus);
+}
