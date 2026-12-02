@@ -25,28 +25,52 @@
   text-decoration: none;
 }
 
-/* Medium Zoom appends its enlarged clone to the body and sets inline geometry.
-   Keep the clone centered throughout both animations. Opacity supplies the
-   transitionend event that Medium Zoom needs to complete opening and closing. */
-img.preview.medium-zoom-image--opened {
-  position: fixed !important;
-  top: 50% !important;
-  left: 50% !important;
-  width: auto !important;
-  height: auto !important;
-  max-width: 66.666vmin !important;
-  max-height: 66.666vmin !important;
-  max-width: 66.666dvmin !important;
-  max-height: 66.666dvmin !important;
-  object-fit: contain;
-  transform: translate(-50%, -50%) !important;
-  opacity: 0;
-  transition: opacity 300ms ease !important;
-}
-
 /* Separate selected and related publications from the introductory content. */
 h2:has(+ .publications) {
   margin-top: 3rem;
 }
 
-/* Keep the source thumbnail visible beneath the preview overlay. */
+
+.publications img.preview { cursor: zoom-in; }
+
+dialog.publication-preview {
+  position: fixed;
+  inset: 0;
+  margin: auto;
+  padding: 2rem;
+  border: 0;
+  background: transparent;
+  color: var(--global-text-color);
+  max-width: 100vw;
+  max-height: 100vh;
+  text-align: center;
+  cursor: zoom-out;
+}
+
+dialog.publication-preview::backdrop {
+  background: var(--global-bg-color);
+  opacity: .85;
+}
+
+dialog.publication-preview img {
+  display: block;
+  margin: auto;
+  width: auto;
+  height: auto;
+  max-width: 66.666vmin;
+  max-height: 66.666vmin;
+  max-width: 66.666dvmin;
+  max-height: 66.666dvmin;
+  object-fit: contain;
+}
+
+.publication-preview-close {
+  position: absolute;
+  top: 0;
+  right: 0;
+  border: 0;
+  background: var(--global-bg-color);
+  color: var(--global-text-color);
+  font-size: 1.5rem;
+  cursor: pointer;
+}
